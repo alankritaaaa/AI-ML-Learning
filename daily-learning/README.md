@@ -4,6 +4,7 @@ My daily learning, practice, and progress.
 
 ## 🗓️ Logs
 
+- [December 25, 2026](./daily-learning/2026-12-25.md)
 - [December 24, 2026](./daily-learning/2026-12-24.md)
 - [December 22, 2026](./daily-learning/2026-12-22.md)
 - [November 16, 2026](./daily-learning/2026-11-16.md)
